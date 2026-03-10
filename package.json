@@ -1,0 +1,8 @@
+{
+  "name": "nedb-lab",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.18.2",
+    "nedb-promises": "^5.0.0"
+  }
+}
