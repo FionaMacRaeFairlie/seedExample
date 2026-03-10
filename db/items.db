@@ -1,0 +1,11 @@
+{"name":"Smartphone X","category":"Mobile","price":799,"stock":18,"description":"5G smartphone with edge‑to‑edge OLED display.","createdAt":{"$$date":1773167443394},"_id":"3P3ZbldCeKclFC8R"}
+{"name":"Wireless Mouse","category":"Accessories","price":29,"stock":60,"description":"Ergonomic wireless mouse suitable for office use.","createdAt":{"$$date":1773167443394},"_id":"5oiEQZOGECLd5iBZ"}
+{"name":"Bluetooth Speaker Mini","category":"Audio","price":49,"stock":50,"description":"Compact portable speaker with surprising bass.","createdAt":{"$$date":1773167443394},"_id":"KJjXWLG3t31LnVj5"}
+{"name":"Smartphone X Lite","category":"Mobile","price":499,"stock":25,"description":"Affordable version with excellent battery life.","createdAt":{"$$date":1773167443394},"_id":"N9UzdqsdytM3zAxp"}
+{"name":"Mechanical Keyboard","category":"Accessories","price":89,"stock":40,"description":"RGB backlit mechanical keyboard with blue switches.","createdAt":{"$$date":1773167443394},"_id":"Tns2K5D1Ov3QGKf0"}
+{"name":"1080p Monitor 24”","category":"Displays","price":129,"stock":22,"description":"Budget‑friendly monitor with great colour reproduction.","createdAt":{"$$date":1773167443394},"_id":"WsNVXQhJRrzctE4E"}
+{"name":"Laptop Air 13","category":"Computers","price":999,"stock":20,"description":"Lightweight ultrabook designed for portability.","createdAt":{"$$date":1773167443394},"_id":"Z69nfWct4qRvJ1QX"}
+{"name":"4K Monitor 27”","category":"Displays","price":349,"stock":10,"description":"Crisp 4K monitor ideal for detailed creative work.","createdAt":{"$$date":1773167443394},"_id":"eWVj4Ll60MoOic3M"}
+{"name":"USB‑C Charging Cable","category":"Accessories","price":12,"stock":120,"description":"Durable braided cable (1m).","createdAt":{"$$date":1773167443394},"_id":"gAYfNyDbulgDhyqI"}
+{"name":"Noise‑Cancelling Headphones","category":"Audio","price":199,"stock":34,"description":"Wireless headphones with adaptive noise cancellation.","createdAt":{"$$date":1773167443394},"_id":"hcXVVxjubao9XXPR"}
+{"name":"Laptop Pro 15","category":"Computers","price":1499,"stock":12,"description":"High‑end laptop with 15-inch display and 16GB RAM.","createdAt":{"$$date":1773167443394},"_id":"p0iTvDfNz1B4SMHO"}
